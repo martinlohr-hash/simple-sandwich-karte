@@ -76,3 +76,6 @@ Wird täglich um 12 Uhr automatisch ergänzt.
 
 ## 2026-11-26
 - − gestrichen: Salsiccia Kürbis Sandwich
+
+## 2026-12-02
+- ✎ umbenannt: Meatball Sandwich → OG Meatball Sandwich

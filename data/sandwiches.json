@@ -1,8 +1,8 @@
 {
-  "checkedOn": "2026-11-29",
-  "autoRunOn": "2026-11-29",
-  "checkedAt": "2026-11-29T18:31:03.856Z",
-  "updatedOn": "2026-11-26",
+  "checkedOn": "2026-12-02",
+  "autoRunOn": "2026-12-02",
+  "checkedAt": "2026-12-02T11:35:05.177Z",
+  "updatedOn": "2026-12-02",
   "items": [
     {
       "sku": "59",
@@ -91,7 +91,7 @@
     },
     {
       "sku": "23",
-      "name": "Meatball Sandwich",
+      "name": "OG Meatball Sandwich",
       "description": "Meatballs (Rind), Tomatensauce, Basilikumöl, Simple Sauce auf Bauernbaguette",
       "priceCents": 990,
       "image": "images/23-fe5fe38b.webp",
