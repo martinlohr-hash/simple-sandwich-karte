@@ -1,7 +1,7 @@
 {
-  "checkedOn": "2026-12-03",
-  "autoRunOn": "2026-12-03",
-  "checkedAt": "2026-12-03T12:17:24.247Z",
+  "checkedOn": "2026-12-04",
+  "autoRunOn": "2026-12-04",
+  "checkedAt": "2026-12-04T18:44:39.161Z",
   "updatedOn": "2026-12-02",
   "items": [
     {
@@ -65,6 +65,18 @@
       ]
     },
     {
+      "sku": "23",
+      "name": "OG Meatball Sandwich",
+      "description": "Meatballs (Rind), Tomatensauce, Basilikumöl, Simple Sauce auf Bauernbaguette",
+      "priceCents": 990,
+      "image": "images/23-fe5fe38b.webp",
+      "allergens": [
+        "Senf",
+        "Milch",
+        "Gluten"
+      ]
+    },
+    {
       "sku": "54",
       "name": "Grilled Cheese Sandwich",
       "description": "Triple Cheese Mix, Thymian, eingelegte Gurken, Chilihonig",
@@ -87,18 +99,6 @@
         "Weizen",
         "Gluten",
         "Soja"
-      ]
-    },
-    {
-      "sku": "23",
-      "name": "OG Meatball Sandwich",
-      "description": "Meatballs (Rind), Tomatensauce, Basilikumöl, Simple Sauce auf Bauernbaguette",
-      "priceCents": 990,
-      "image": "images/23-fe5fe38b.webp",
-      "allergens": [
-        "Senf",
-        "Milch",
-        "Gluten"
       ]
     }
   ],
