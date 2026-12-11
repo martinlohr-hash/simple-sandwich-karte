@@ -1,21 +1,32 @@
 {
-  "checkedOn": "2026-12-08",
+  "checkedOn": "2026-12-11",
   "autoRunOn": "2026-12-08",
-  "checkedAt": "2026-12-08T21:46:28.525Z",
+  "checkedAt": "2026-12-11T08:51:43.179Z",
   "updatedOn": "2026-12-02",
   "items": [
     {
-      "sku": "59",
-      "name": "Big J Pastrami",
-      "description": "Extraportion: 250+ g Pastrami vom Degenhof in der Nordheide, serviert mit Meerrettichcrème, Coleslaw, Pickles und Schnittlauch, auf Sauerteigweißbrot von FeuFou",
-      "priceCents": 2190,
-      "image": "images/59-855ab701.webp",
+      "sku": "64",
+      "name": "Mortadella Sandwich",
+      "description": "Italienische Mortadella, Stracciatella di Burrata, Pistazien-Olivenöl, Sauerteigbrot von FeuFou",
+      "priceCents": 950,
+      "image": "images/64-445efd79.webp",
       "allergens": [
-        "Ei",
-        "Senf",
-        "sulphur",
+        "Schalenfrüchte",
+        "pistachios",
         "Milch",
         "Weizen",
+        "Gluten"
+      ]
+    },
+    {
+      "sku": "23",
+      "name": "OG Meatball Sandwich",
+      "description": "Meatballs (Rind), Tomatensauce, Basilikumöl, Simple Sauce auf Bauernbaguette",
+      "priceCents": 990,
+      "image": "images/23-fe5fe38b.webp",
+      "allergens": [
+        "Senf",
+        "Milch",
         "Gluten"
       ]
     },
@@ -35,14 +46,15 @@
       ]
     },
     {
-      "sku": "64",
-      "name": "Mortadella Sandwich",
-      "description": "Italienische Mortadella, Stracciatella di Burrata, Pistazien-Olivenöl, Sauerteigbrot von FeuFou",
-      "priceCents": 950,
-      "image": "images/64-445efd79.webp",
+      "sku": "59",
+      "name": "Big J Pastrami",
+      "description": "Extraportion: 250+ g Pastrami vom Degenhof in der Nordheide, serviert mit Meerrettichcrème, Coleslaw, Pickles und Schnittlauch, auf Sauerteigweißbrot von FeuFou",
+      "priceCents": 2190,
+      "image": "images/59-855ab701.webp",
       "allergens": [
-        "Schalenfrüchte",
-        "pistachios",
+        "Ei",
+        "Senf",
+        "sulphur",
         "Milch",
         "Weizen",
         "Gluten"
@@ -62,18 +74,6 @@
         "Weizen",
         "Gluten",
         "Soja"
-      ]
-    },
-    {
-      "sku": "23",
-      "name": "OG Meatball Sandwich",
-      "description": "Meatballs (Rind), Tomatensauce, Basilikumöl, Simple Sauce auf Bauernbaguette",
-      "priceCents": 990,
-      "image": "images/23-fe5fe38b.webp",
-      "allergens": [
-        "Senf",
-        "Milch",
-        "Gluten"
       ]
     },
     {
