@@ -1,12 +1,12 @@
 {
-  "checkedOn": "2026-12-11",
-  "autoRunOn": "2026-12-08",
-  "checkedAt": "2026-12-11T08:51:43.179Z",
-  "updatedOn": "2026-12-02",
+  "checkedOn": "2026-12-16",
+  "autoRunOn": "2026-12-16",
+  "checkedAt": "2026-12-16T19:46:57.974Z",
+  "updatedOn": "2026-12-16",
   "items": [
     {
       "sku": "64",
-      "name": "Mortadella Sandwich",
+      "name": "The Italian",
       "description": "Italienische Mortadella, Stracciatella di Burrata, Pistazien-Olivenöl, Sauerteigbrot von FeuFou",
       "priceCents": 950,
       "image": "images/64-445efd79.webp",

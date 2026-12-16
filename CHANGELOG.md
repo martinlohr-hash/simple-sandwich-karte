@@ -79,3 +79,6 @@ Wird täglich um 12 Uhr automatisch ergänzt.
 
 ## 2026-12-02
 - ✎ umbenannt: Meatball Sandwich → OG Meatball Sandwich
+
+## 2026-12-16
+- ✎ umbenannt: Mortadella Sandwich → The Italian
